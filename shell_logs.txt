@@ -1,0 +1,483 @@
+    1  whoami
+    2  logout
+    3  git clone https://github.com/cs429-sp2026/ci-lab-Owenchen99.git
+    4  git clone https://github.com/cs429-sp2026/ci-lab-Owenchen99.git
+    5  git clone https://github.com/cs429-sp2026/ci-lab-Owenchen99.git
+    6  logout
+    7  logout
+    8  make test_week2
+    9  make test_week2
+   10  make test_week2
+   11  make test week 2
+   12  make clean
+   13  make test week 2
+   14  make test_week2
+   15  make test_week2
+   16  make test_week2
+   17  make test_week2
+   18  make test_week2
+   19  make test_wee2
+   20  make test_week2
+   21  make test_week2
+   22  make test_week 2
+   23  make test_week2
+   24  make test_week2
+   25  make test_week2
+   26  make clean
+   27  make test_week2
+   28  make test_week2
+   29  make test_week2
+   30  make clean
+   31  make test_week2
+   32  make test_week2
+   33  make test_week2
+   34  make test_week2
+   35  make test_week2
+   36  make test_week2
+   37  make clean
+   38  make test_week2
+   39  make test_week2
+   40  make test_week2
+   41  make clean
+   42  make test_week2
+   43  make clean
+   44  make test_week2
+   45  make test_weel2
+   46  make test_week2
+   47  make test_week2
+   48  git add .
+   49  git add ..
+   50  git commit -m "yurr"
+   51  git push
+   52  make test_week3
+   53  make test_week2
+   54  make test_week3
+   55  ssh owenc@azurite.cs.utexas.edu 
+   56  git add .
+   57  git add .
+   58  cd ci-lab-Owenchen99/
+   59  git add .
+   60  git commit -m "finished"
+   61  git push
+   62  make test_week3
+   63  make test_week3
+   64  make test_week3
+   65  make test_week3
+   66  make test_week3
+   67  make test_week3
+   68  make test_week3
+   69  make test_week3
+   70  make test_week3
+   71  make clean
+   72  make test_week3
+   73  make test_week3
+   74  make clean
+   75  make test_week3
+   76  make_testweek3
+   77  make test_week3
+   78  make test_week3
+   79  make test_week3
+   80  make clean
+   81  make test_week3
+   82  make test_week3
+   83  make test_week3
+   84  make clean
+   85  make test_week3
+   86  make test_hashtable
+   87  make test_week4
+   88  make test_week4
+   89  make test_week4
+   90  make clean
+   91  make test_week4
+   92  make test_week4
+   93  make clean
+   94  make test_week4
+   95  make test_week4
+   96  make test_week4
+   97  make clean
+   98  make test_week4
+   99  grep -R "typedef.*HashTable\|typedef.*Hashtable\|struct HashTable\|struct Hashtable" -n include src hashtable
+  100  make test_week4
+  101  make clean
+  102  make test_week4
+  103  make test_week4
+  104  make test_week4
+  105  make test_week4
+  106  make test_week4
+  107  make clean
+  108  make test_week4
+  109  make test_week4
+  110  make clean
+  111  make test_week4
+  112  make clear
+  113  make test_week4
+  114  make test_week4
+  115  make test_week4
+  116  make clean
+  117  make test_week4
+  118  cd ci-lab-Owenchen99/
+  119  git add .
+  120  git commit -m "done"
+  121  git push
+  122  make test_week4
+  123   echo -e "cmp x0, x0\nb.eq fail" | ./bin/ci
+  124  echo -e "cmp x0, x0\nb.eq fail" | ./bin/ci
+  125  make clean
+  126  make
+  127  make clean
+  128  make
+  129  echo -e "cmp x0, x0\nb.eq fail" | ./bin/ci
+  130  make clean
+  131  make
+  132  make clean
+  133  make
+  134  echo -e "cmp x0, x0\nb.eq fail" | ./bin/ci
+  135  echo -e "cmp x0, x0" | ./bin/ci
+  136  echo -e "b.eq fail" | ./bin/ci
+  137  make
+  138  echo -e "cmp x0, x0\nb.eq fail" | ./bin/ci
+  139  make clean
+  140  cat > test.asml << 'EOF'
+  141  cmp x0, x0
+  142  b.eq fail
+  143  EOF
+  144  ./bin/ci -i test.asml
+  145  make
+  146  ./bin/ci -i test.asml
+  147  make
+  148  ./bin/ci -i test.asml
+  149  cat > test2.asml << 'EOF'
+  150  mov x0, 2
+  151  cmp x0, 1
+  152  b.gt fail
+  153  EOF
+  154  ./bin/ci -i test2.asml
+  155  cat > test3.asml << 'EOF'
+  156  cmp x0, 1
+  157  b.lt fail
+  158  EOF
+  159  ./bin/ci -i test3.asml
+  160  cat > test4.asml << 'EOF'
+  161  call .2
+  162  EOF
+  163  ./bin/ci -i test4.asml
+  164  make clean
+  165  make test_week4
+  166  cat test.asml | ./bin/ci
+  167  cat > test_dot.asml << 'EOF'
+  168  .L1:
+  169  nop
+  170  call .L1
+  171  EOF
+  172  ./bin/ci -i test_dot.asml
+  173  make clean
+  174  cat > test_dot.asml << 'EOF'
+  175  .L1:
+  176  nop
+  177  call .L1
+  178  EOF
+  179  ./bin/ci -i test_dot.asml
+  180  make
+  181  cat > test_dot2.asml << 'EOF'
+  182  call .2
+  183  EOF
+  184  ./bin/ci -i test_dot2.asml
+  185  make
+  186  cat > test3_modified.asml << 'EOF'
+  187  cmp x0, x0
+  188  b.gt fail
+  189  mov x0, 42
+  190  print x0, B
+  191  EOF
+  192  ./bin/ci -i test3_modified.asml
+  193  ./bin/ci -i test.asml
+  194  make test_week4
+  195  ./bin/ci -i test.asml
+  196  ./bin/ci < test.asml
+  197  ./bin/ci < test5.asml
+  198  valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes --verbose ./bin/ci -i test.asml
+  199  ./ci_reference -i 'testcases/week4/b.eq_err.s' -o ref.out
+  200  ./bin/ci -i 'testcases/week4/b.eq_err.s' -o ci.out
+  201  diff -u ref.out ci.out
+  202  make test_week4
+  203  git clone https://github.com/cs429-sp2026/mm-lab-Owenchen99.git
+  204  python3 driver.py -w1
+  205  ./runner -f traces/week1/short1.rep
+  206  ./runner traces/week1/short1.rep
+  207  cat traces/README
+  208  ./runner -h
+  209  cat traces/week1/short1.rep
+  210  ./runner -r -v traces/week1/short1.rep
+  211  ./runner -r -v traces/week1/short1.rep
+  212  make clean
+  213  ./runner -r -v traces/week1/short1.rep
+  214  ./runner -r -v traces/week1/short1.rep
+  215  cat traces/week1/short1.rep
+  216  ./runner -r -v traces/week1/short1.rep
+  217  make && ./runner -r -v traces/week1/short1.rep
+  218  python3 driver.py -w1
+  219  make && python3 driver.py -w1
+  220  make && python3 driver.py -w1
+  221  cd mm-lab-Owenchen99
+  222  git add .
+  223  git commit -m "all"
+  224  git push
+  225  make && python3 driver.py
+  226  make && python3 driver.py
+  227  cat traces/week2/complex/random-medium.rep | head -20
+  228  make && python3 driver.py
+  229  make clean
+  230  make && python3 driver.py
+  231  ./runner -r -v traces/week2/complex/oom.rep 2>&1 | tail -30
+  232  grep "a 471" traces/week2/complex/oom.rep
+  233  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep -A5 "line 855"
+  234  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep -B2 -A2 "20971520"
+  235  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep "20971520"
+  236  grep "a 83 " traces/week2/complex/oom.rep
+  237  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep -B2 -A2 "line 86"
+  238  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep -B2 -A2 "line 86"
+  239  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep "id 83"
+  240  cd mm-lab-Owenchen99/
+  241  git add .
+  242  git commit -m "yay"
+  243  git push
+  244  cd mm-lab-Owenchen99/
+  245  clean
+  246  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep "id 83"
+  247  timeout 60 ./runner -r traces/week2/complex/oom.rep 2>&1 | grep "Allocating 20971520"
+  248  ./runner -r traces/week2/complex/oom.rep 2>&1 | tail -50 | head -30
+  249  ./runner -r traces/week2/complex/oom.rep 2>&1 | grep -E "(failed|ERROR)" | head -5
+  250  sed -n '855,860p' traces/week2/complex/oom.rep
+  251  make && ./runner -r traces/week2/complex/oom.rep
+  252  ./runner -r traces/week2/complex/random-medium.rep
+  253  make && python3 driver.py
+  254  cd mm-lab-Owenchen99/
+  255  git add .
+  256  git commit -m "x"
+  257  git push
+  258  git clone https://github.com/cs429-sp2026/se-lab-capricorn.git
+  259  ls
+  260  cd .ssh
+  261  ls
+  262  cat authorized_keys 
+  263  git clone git@github.com:cs429-sp2026/se-lab-capricorn.git
+  264  ls
+  265  ssh-keygen
+  266  ls
+  267  cat id_ed25519.pub 
+  268  git clone git@github.com:cs429-sp2026/se-lab-capricorn.git
+  269  exit
+  270  git clone git@github.com:cs429-sp2026/se-lab-capricorn.git
+  271  bin/test-hw
+  272  make week1
+  273  git add "config.mk" , "instr_Fetch.c"
+  274  git add "config.mk"
+  275  git add "instr_Fetch.c"
+  276  git add "src/pipe/instr_Fetch.c"
+  277  git commit -m "change errors"
+  278  git push
+  279  make week1
+  280  bin/test-hw
+  281  git add .
+  282  git commit -m "yay"
+  283  git push
+  284  git clone git@github.com:Owenchen99/CLTP-practice-b.git
+  285  mkdir ~/.gdbinit
+  286  cd ~
+  287  cd .gdbinit/
+  288  make
+  289  mini_ci testcases/basic_add.s
+  290  gdb mini_ci
+  291  make debug
+  292  make clean
+  293  make
+  294  make debug
+  295  make clean
+  296  make debug
+  297  gdb mini_ci
+  298  make debug
+  299  make clean
+  300  make debug
+  301  gdb
+  302  gdb mini_ci
+  303  make clean
+  304  make debug
+  305  mini_ci testcases/basic_add.s
+  306  ping azurite
+  307  make clean
+  308  make 
+  309  make clean
+  310  make debug
+  311  mini_ci testcases/basic_add.s
+  312  make check
+  313  chmod +x
+  314  chmod +x mini_ci_reference
+  315  make check
+  316  make clean
+  317  make debug
+  318  gdb mini_ci
+  319  make clean
+  320  make debug
+  321  make check
+  322  make clean
+  323  make check
+  324  make clean
+  325  make debug
+  326  gdb mini_ci
+  327  make clean
+  328  make check
+  329  git add calculator.c
+  330  git history
+  331  history
+  332  history > shell_logs.txt
+  333  ls
+  334  gdb mini_ci
+  335  touch gdb_logs.txt
+  336  git status
+  337  git add .
+  338  git status
+  339  git commit -m "complete"
+  340  git push
+  341  pwd
+  342  ls
+  343  ls -a
+  344  vi .gdbinit
+  345  echo  
+  346  echo "set history save on" > ~/.gdbinit
+  347  cat ~/.gdbinit
+  348  rm -rf .gdbinit
+  349  ls -a
+  350  echo "set history save on" > ~/.gdbinit
+  351  cat .gdbinit
+  352  ls -a
+  353  rm -rf CLTP-practice-b 
+  354  ls -a
+  355  git remote -v
+  356  make cheba
+  357  chmod +x ref_sb
+  358  make cheba
+  359  bin/sb testcases/catdel.trace
+  360  bin/sb -i testcases/catdel.trace
+  361  make clean
+  362  make snarfs
+  363  make potbelly
+  364  gdb bin/sb
+  365  make clean
+  366  make potbelly
+  367  bin/sb -i testcases/catdel.trace
+  368  ref_sb -1 testcases/catdel.trace
+  369  ref_sb -i testcases/catdel.trace
+  370  make clean
+  371  make snarfs
+  372  make cheba
+  373  touch shell_logs.txt
+  374  history
+  375  history > shell_logs.txt
+  376  git add .
+  377  git commit -m "complete"
+  378  git push
+  379  make
+  380  make all
+  381  make test
+  382  make check
+  383  make clean
+  384  make debug
+  385  gdb bin/scheduler
+  386  make clean
+  387  make debug
+  388  gdb bin/scheduler
+  389  make debug
+  390  gdb bin/scheduler
+  391  make debug
+  392  gdb bin/scheduler
+  393  make check
+  394  make clean
+  395  bin/scheduler -i testcases/basic
+  396  make clean
+  397  make all
+  398  bin/scheduler -i testcases/basic
+  399  chmod +x ref_scheduler
+  400  mke debug
+  401  make debug
+  402  make check
+  403  gdb bin/scheduler
+  404  make all
+  405  make debug
+  406  bin/scheduler -i testcases/basic
+  407  git clone git@github.com:Owenchen99/CLTP-practice-d.git
+  408  git remote -v
+  409  ls -a
+  410  rm -rf CLTP-practice-d
+  411  ls -a
+  412  git clone git@github.com:cs429-sp2026/proficiency-2-oc5747.git
+  413  history
+  414  git checkout.
+  415  git restore.
+  416  make all
+  417  history
+  418  scp ~/Downloads/s26_selab.pdf <server>:/u/owenc/se-lab-capricorn/ 
+  419  git add . 
+  420  git commit -m "yay"
+  421  git push
+  422  curl -fsSL https://claude.ai/install.sh | bash
+  423  claude --help
+  424  claude
+  425  echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+  426  claude --help
+  427  claude "using all the files in this se-lab repository complete all the week 2 requirements in this give pdf" '/Users/owenchen/Downloads/s26_selab.pdf'
+  428  git add .
+  429  git commit -m "done"
+  430  git push
+  431  git pull --rebase origin main
+  432  git rebase --abort
+  433  rm -f .claude/.nfs0000000000b1ddd0800000878
+  434  git pull --rebase origin main
+  435  git push
+  436  git checkout main
+  437  rm -f .claude/.nfs0000000000b1ddd0800000878
+  438  git checkout main
+  439  rm -f .claude/.nfs0000000000b1ddd0800000878
+  440  git checkout main
+  441  ls .claude/
+  442  git checkout -f main
+  443  git pull --rebase origin main
+  444  git rebase --abort
+  445  git pull --rebase origin main
+  446  echo ".claude/.nfs*" >> .gitignore
+  447  git rebase --abort
+  448  git rm -r --cached .claude/
+  449  rm -fr .git/rebase-merge
+  450  git pull --rebase origin main
+  451  git add .
+  452  git commit -m "complete"
+  453  git push
+  454  git checkout -f main
+  455  git push
+  456  git pull origin main --no-rebase
+  457  git checkout --ours src/pipe/forward.c
+  458  git checkout --ours src/pipe/hazard_control.c
+  459  git add src/pipe/forward.c src/pipe/hazard_control.c
+  460  git commit
+  461  git push
+  462  claude
+  463  history
+  464  git add . 
+  465  git commit -m "complete"
+  466  git push
+  467  rm -rf cltp-2-practiceformb
+  468  git clone git@github.com:Owenchen99/cltp-2-practiceformb.git
+  469  make all
+  470  make check
+  471  make test
+  472  make check
+  473  make clean
+  474  make all
+  475  make debug
+  476  gdb bin/treap
+  477  make clean
+  478  make debug
+  479  gdb bin/treap
+  480  make clean
+  481  make all
+  482  make check
+  483  history > shell_logs.txt
